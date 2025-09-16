@@ -1346,7 +1346,7 @@ def main():
     
     with action_col2:
         if st.button("🔄 Reset Filters", use_container_width=True):
-            # Clear session state and rerun
+            
             for key in list(st.session_state.keys()):
                 if key.startswith('main_search') or key.startswith('filter_'):
                     del st.session_state[key]
